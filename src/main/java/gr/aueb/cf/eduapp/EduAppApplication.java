@@ -7,6 +7,7 @@ import org.springframework.resilience.annotation.EnableResilientMethods;
 
 @SpringBootApplication
 @EnableResilientMethods
+@EnableJpaRepositories
 public class EduAppApplication {
 
     public static void main(String[] args) {
